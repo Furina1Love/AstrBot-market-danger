@@ -2,11 +2,11 @@
   "$meta": {
     "schema_version": 1,
     "name": "AstrBot Community Danger Plugins Market",
-    "version": "2026-12-09T03:04:17.798Z",
+    "version": "2026-12-10T12:11:08.668Z",
     "homepage": "https://github.com/Furina1Love/AstrBot-market-danger/edit/main/package.json",
     "repository": "https://github.com/Furina1Love/AstrBot-market-danger",
     "description": "AstrBot Danger Plugins Market",
-    "updated_at": "2026-12-09T03:04:17.798Z"
+    "updated_at": "2026-12-10T12:11:08.668Z"
   },
   "backrooms-yrc/astrbot_plugin_currentcortex": {
     "author": "backrooms-yrc",
@@ -40,9 +40,9 @@
       "aiocqhttp"
     ],
     "astrbot_version": ">=4.15.0",
-    "updated_at": "2026-08-20T12:28:57.703Z",
+    "updated_at": "2026-12-10T12:11:08.668Z",
     "commit_sha": "5006003058e24b68625a39905d821bd8c90513bb",
-    "stars": 0,
+    "stars": 1,
     "download_count": 0
   },
   "shitianyaa/astrbot_plugin_get_px": {
@@ -78,9 +78,9 @@
       "aiocqhttp"
     ],
     "astrbot_version": ">=4.15.0",
-    "updated_at": "2026-08-20T08:57:34.921Z",
+    "updated_at": "2026-12-10T12:11:08.668Z",
     "commit_sha": "07f2c83325d33fb6ac662dd6ed98b7955d7e5c74",
-    "stars": 0,
+    "stars": 1,
     "download_count": 0
   },
   "Adebush/auto_delete_files": {
@@ -97,9 +97,9 @@
       "aiocqhttp"
     ],
     "astrbot_version": ">=4.0.0",
-    "updated_at": "2026-08-20T09:41:35.093Z",
+    "updated_at": "2026-12-10T12:11:08.668Z",
     "commit_sha": "ac466bdc70ea244ac5eb266f894b4f007232f7c5",
-    "stars": 0,
+    "stars": 1,
     "download_count": 0
   },
   "GEMILUXVII/astrbot_plugin_jm_cosmos": {
@@ -116,9 +116,9 @@
       "aiocqhttp"
     ],
     "astrbot_version": "<=9178",
-    "updated_at": "2026-12-09T03:04:17.798Z",
+    "updated_at": "2026-12-10T12:11:08.668Z",
     "commit_sha": "75834072d21d599861d0fbb7d23f83dc85ddc476",
-    "stars": 320,
+    "stars": 321,
     "download_count": 0
   }
 }
