@@ -2,11 +2,11 @@
   "$meta": {
     "schema_version": 1,
     "name": "AstrBot Community Danger Plugins Market",
-    "version": "2026-12-14T23:57:35.010Z",
+    "version": "2026-12-15T18:20:00.035Z",
     "homepage": "https://github.com/Furina1Love/AstrBot-market-danger/edit/main/package.json",
     "repository": "https://github.com/Furina1Love/AstrBot-market-danger",
     "description": "AstrBot Danger Plugins Market",
-    "updated_at": "2026-12-14T23:57:35.010Z"
+    "updated_at": "2026-12-15T18:20:00.035Z"
   },
   "backrooms-yrc/astrbot_plugin_currentcortex": {
     "author": "backrooms-yrc",
@@ -48,19 +48,19 @@
   "shitianyaa/astrbot_plugin_get_px": {
     "author": "shitianyaa",
     "name": "astrbot_plugin_get_px",
-    "version": "3.9.0",
+    "version": "4.0.0",
     "repo": "https://github.com/shitianyaa/astrbot_plugin_get_px",
     "desc": "通过 Lolicon 标签搜索或随机获取普通分级插画，失败时可用 Pixiv refresh_token 回退到搜索或推荐作品。支持内容安全策略、每日签到、群签到排行、主题商店、WebUI 管理中心、请求频率限制和发送重试。",
     "display_name": "画境拾珍",
-    "download_url": "https://github.com/shitianyaa/astrbot_plugin_get_px/archive/refs/tags/v3.9.0.zip",
+    "download_url": "https://github.com/shitianyaa/astrbot_plugin_get_px/archive/refs/tags/v4.0.0.zip",
     "logo": "",
     "category": "神秘",
     "support_platforms": [
       "aiocqhttp"
     ],
     "astrbot_version": ">=4.16",
-    "updated_at": "2026-12-12T04:50:33.389Z",
-    "commit_sha": "18bc1b49542193750be3215b27496327f80c541b",
+    "updated_at": "2026-12-15T18:20:00.035Z",
+    "commit_sha": "9d6da8c56faf646646018a4e061f1bcf0433b5a3",
     "stars": 38,
     "download_count": 0
   },
