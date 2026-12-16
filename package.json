@@ -2,11 +2,11 @@
   "$meta": {
     "schema_version": 1,
     "name": "AstrBot Community Danger Plugins Market",
-    "version": "2026-12-15T18:20:00.035Z",
+    "version": "2026-12-16T10:38:31.589Z",
     "homepage": "https://github.com/Furina1Love/AstrBot-market-danger/edit/main/package.json",
     "repository": "https://github.com/Furina1Love/AstrBot-market-danger",
     "description": "AstrBot Danger Plugins Market",
-    "updated_at": "2026-12-15T18:20:00.035Z"
+    "updated_at": "2026-12-16T10:38:31.589Z"
   },
   "backrooms-yrc/astrbot_plugin_currentcortex": {
     "author": "backrooms-yrc",
@@ -59,9 +59,9 @@
       "aiocqhttp"
     ],
     "astrbot_version": ">=4.16",
-    "updated_at": "2026-12-15T18:20:00.035Z",
+    "updated_at": "2026-12-16T10:38:31.589Z",
     "commit_sha": "9d6da8c56faf646646018a4e061f1bcf0433b5a3",
-    "stars": 38,
+    "stars": 39,
     "download_count": 0
   },
   "Adebush/astrbot_plugin_helps_image": {
